@@ -177,15 +177,17 @@ margin-top:20px;
 }
 
 .photo{
-height:250px;
-border-radius:20px;
-background:rgba(255,255,255,.08);
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:1.2rem;
+width:100%;
+height:500px;
+object-fit:cover;
+border-radius:25px;
+box-shadow:0 0 25px rgba(255,255,255,.15);
+transition:.5s;
 }
 
+.photo:hover{
+transform:scale(1.03);
+}
 /* CORAÇÕES */
 
 .heart{
@@ -340,11 +342,13 @@ Nossas fotos</p>
 
 <div class="gallery">
 
-<div class="C:\Users\João Pedro\Pictures\WhatsApp Image 2026-06-23 at 12.53.41.jpeg">Foto 1</div>
+<img src="imagens/foto1.jpg" class="photo">
 
-<div class="C:\Users\João Pedro\Pictures\WhatsApp Image 2026-06-23 at 12.53.42 (1).jpeg">Foto 2</div>
+<img src="imagens/foto2.jpg" class="photo">
 
-<div class="C:\Users\João Pedro\Pictures\WhatsApp Image 2026-06-23 at 12.53.42.jpeg">Foto 3</div>
+<img src="imagens/foto3.jpg" class="photo">
+
+</div>
 
 </div>
 
